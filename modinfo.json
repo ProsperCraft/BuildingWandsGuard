@@ -1,0 +1,11 @@
+{
+  "type": "code",
+  "modid": "buildingwandsguard",
+  "name": "Building Wands Server Guard",
+  "authors": ["ProsperCraft"],
+  "version": "1.0.0",
+  "side": "server",
+  "requiredOnClient": false,
+  "description": "Server-only add-on for QP's Building Wands. Makes the server check wand placements: the player must hold a wand, the fill must start within reach, stay connected, stay under 1000 blocks and within 64 blocks. Stops modified clients from placing blocks anywhere.",
+  "dependencies": { "game": "1.22.0", "buildingwands": "1.0.2" }
+}
